@@ -1,0 +1,11 @@
+# Secretos
+.env
+
+# Entorno virtual
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+
+# Base de datos (se regenera con crear_base.py)
+data/*.db
